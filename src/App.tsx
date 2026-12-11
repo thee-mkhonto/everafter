@@ -3,6 +3,7 @@ import {useState} from 'react';
 import {motion, AnimatePresence} from 'motion/react';
 import {wedding} from './wedding';
 import Countdown from './Countdown'
+import { ChevronDown } from 'lucide-react';
 
 const scenes = [
   '/images/envelope-closed.webp',
@@ -50,6 +51,21 @@ function App() {
             <span>&</span>
             <h1>{wedding.groom}</h1>
             <p>{wedding.date}</p>
+            <motion.div
+            className="scroll-indicator"
+            animate={{y: [0, 6, 0]}}
+            transition={{
+              duration:2,
+              repeat: Infinity,
+              ease: 'easeInOut'
+            }}
+            onClick={() =>{
+              document.querySelector('story')?.
+              scrollIntoView({ behavior:'smooth'})
+            }}>
+              <span> Scroll to discover</span>
+              <ChevronDown size={20}
+              strokeWidth={1}/> </motion.div>
           </motion.div>
       </section>
        <motion.section className="story"
