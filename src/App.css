@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #211a14;
+}
+
+.cover {
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  max-width: 540px;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+}
+
+.hero {
+  position: relative;
+  height: 100dvh;
+  max-width: 540px;
+  margin:auto;
+  overflow: hidden;
+  color:#f4ede1
+}
+
+.hero img {
+  width:100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position:absolute;
+  bottom:8%;
+  width: 100%;
+  text-align: center;
+  text-shadow: 0 2px 15px #0008;
+
+}
+
+.hero-content h1 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 64px;
+  font-weight:400;
+  line-height: 1;
+  margin: 8px 0;
+  color:#f4ede1;
+  
+}
+
+.hero-content p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero-content span {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+  font-style: italic;
+}
+
+.invitation-page {
+  max-width: 540px;
+  margin: auto;
+  background: #f4ede1;
+}
+
+.story {
+  padding: 65px 28px;
+  text-align: center;
+  color: #292621;
+  }
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #896b3d;
+  }
+
+  .story h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 24px 0 32px
+  }
+
+  .story img {
+    width: 100%;
+    display: block;
+  }
+
+  .story p {
+    line-height: 1.8;
+  }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+  }
+
+  .hero-content h1,
+  .hero-content span,
+  .story h2 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  
+
+  .countdown {
+    background: #292621;
+    color: #f4ede1;
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .countdown .eyebrow {
+    color: #b9a58a
+  }
+
+  .countdown h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1;
+    margin: 30px 0 45px
+  }
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 40px;
+  }
+
+  .time-unit {
+    border-right: 1px solid #896b3d;
+  }
+
+  .time-unit:last-child {
+    border: none;
+  }
+
+  .time-unit span {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28pxcx, 8vw, 44px);
+    font-variant-numeric:tabular-nums;
+  }
+
+  .time-unit small {
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #b9a58a;
+  }
+
+  .countdown > p:last-child {
+    font-family: 'Cormorant Garamond', serif;
+    font-family:20px;
+    font-style: italic;
+  }
+
+  .open-button {
+    
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index:5;
+    padding: 14px 32px;
+    border: 1px solid #e8d6b5;
+    border-radius: 40px;
+    background: #29262166;
+    backdrop-filter: blur(8px);
+    color: #f4ede1;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .open-button span {
+    font-size: 12px;
+    margin-left: 18px
+  }
+
